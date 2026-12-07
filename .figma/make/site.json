@@ -1,0 +1,10 @@
+{
+  "description": "Monitor fogponics sensors, control system hardware, track strawberry growth, and compare study results across experimental groups.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
